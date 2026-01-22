@@ -1,0 +1,180 @@
+{
+  "sobreMi": {
+    "nombre": "José Manuel",
+    "titulo": "Desarrollador Web Full Stack",
+    "descripcion": "¡Hola!, soy José Manuel. Bienvenido a mi portfolio. Llevo muchos años programando y me apasiona el encontrar nuevas formas de solucionar problemas cotidianos. Si tienes alguna duda, no dudes en contactar conmigo.",
+    "foto": "https://ui-avatars.com/api/?name=Jose+Manuel&background=3b82f6&color=fff&size=200",
+    "cvUrl": "/cv-jose-manuel.pdf",
+    "redesSociales": {
+      "github": "https://github.com/jpprguezz",
+      "linkedin": "https://linkedin.com/in/josemanuel",
+      "email": "josemanuel@ejemplo.com"
+    }
+  },
+"proyectos": [
+    {
+      "id": 1,
+      "title": "Lumino",
+      "description": "Red social educativa dirigida para las instituciones públicas. Controla tanto las asignaturas como las notas de profesores y alumnos.",
+      "link": "https://github.com/jpprguezz/lumino",
+      "technologies": ["Python", "Django", "PostgreSQL", "HTML/CSS"],
+      "github": "https://github.com/jpprguezz/lumino"
+    },
+    {
+      "id": 2,
+      "title": "Gestor de Archivos",
+      "description": "Aplicación web para gestionar archivos multimedia como audios, videos, imágenes y documentos de forma eficiente.",
+      "link": "https://github.com/jpprguezz/gestor-archivos",
+      "technologies": ["JavaScript", "Node.js", "Express", "MongoDB"],
+      "github": "https://github.com/jpprguezz/gestor-archivos"
+    }
+  ],
+"habilidades": [
+    {
+      "id": 1,
+      "name": "Python",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg",
+      "description": "Desarrollo de aplicaciones con Python, incluyendo Django y automatización de scripts.",
+      "level": 90,
+      "category": "languages"
+    },
+    {
+      "id": 2,
+      "name": "JavaScript",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg",
+      "description": "Desarrollo web con JavaScript, incluyendo jQuery y frameworks modernos.",
+      "level": 85,
+      "category": "languages"
+    },
+    {
+      "id": 3,
+      "name": "HTML5",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg",
+      "description": "Estructuración de páginas web con HTML5 y semántica moderna.",
+      "level": 95,
+      "category": "frontend"
+    },
+    {
+      "id": 4,
+      "name": "CSS3",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg",
+      "description": "Estilizado avanzado con CSS3, Flexbox, Grid y animaciones.",
+      "level": 90,
+      "category": "frontend"
+    },
+    {
+      "id": 5,
+      "name": "Django",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Django_logo.svg",
+      "description": "Desarrollo de aplicaciones web con Django framework.",
+      "level": 85,
+      "category": "backend"
+    },
+    {
+      "id": 6,
+      "name": "Bootstrap",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bootstrap_logo.svg",
+      "description": "Diseño responsivo rápido con Bootstrap framework.",
+      "level": 88,
+      "category": "frontend"
+    },
+    {
+      "id": 7,
+      "name": "Vue.js",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg",
+      "description": "Desarrollo de aplicaciones SPA con Vue 3 y Composition API.",
+      "level": 80,
+      "category": "frontend"
+    },
+    {
+      "id": 8,
+      "name": "jQuery",
+      "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg",
+      "description": "Manipulación del DOM y efectos con jQuery.",
+      "level": 85,
+      "category": "frontend"
+    },
+    {
+      "id": 9,
+      "name": "PHP",
+      "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg",
+      "description": "Desarrollo de aplicaciones web dinámicas con PHP.",
+      "level": 75,
+      "category": "backend"
+    },
+    {
+      "id": 10,
+      "name": "MySQL",
+      "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+      "description": "Diseño y gestión de bases de datos relacionales con MySQL.",
+      "level": 85,
+      "category": "databases"
+    },
+    {
+      "id": 11,
+      "name": "SQLite",
+      "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg",
+      "description": "Gestión de bases de datos ligeras con SQLite.",
+      "level": 80,
+      "category": "databases"
+    },
+    {
+      "id": 12,
+      "name": "XML",
+      "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xml/xml-original.svg",
+      "description": "Definición y procesamiento de documentos XML.",
+      "level": 75,
+      "category": "languages"
+    },
+    {
+      "id": 13,
+      "name": "Bash",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg",
+      "description": "Scripting y automatización en Bash shell.",
+      "level": 80,
+      "category": "tools"
+    },
+    {
+      "id": 14,
+      "name": "Linux",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png",
+      "description": "Administración de sistemas Linux y línea de comandos.",
+      "level": 82,
+      "category": "tools"
+    },
+    {
+      "id": 15,
+      "name": "Docker",
+      "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+      "description": "Contenedorización de aplicaciones con Docker.",
+      "level": 70,
+      "category": "tools"
+    },
+    {
+      "id": 16,
+      "name": "WordPress",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/98/WordPress_blue_logo.svg",
+      "description": "Desarrollo y personalización de sitios web con WordPress.",
+      "level": 80,
+      "category": "cms"
+    }
+  ],
+  "experiencia": [
+    {
+      "id": 1,
+      "empresa": "IES Puerto de la Cruz",
+      "posicion": "Formación en DAW",
+      "fecha": "2023 - 2025",
+      "descripcion": "Formación en Desarrollo de Aplicaciones Web. Aprendizaje de tecnologías frontend y backend, incluyendo Python, Django, JavaScript, HTML, CSS, y bases de datos.",
+      "tecnologias": ["Python", "Django", "JavaScript", "HTML", "CSS", "MySQL"]
+    }
+  ],
+  "contacto": {
+    "email": "joseclases222@gmail.com",
+    "github": "https://github.com/jpprguezz",
+    "linkedin": "https://linkedin.com/in/josemanuel",
+    "telefono": "+34 600 000 000",
+"ubicacion": "Tenerife, Canarias, España"
+  }
+}
+
